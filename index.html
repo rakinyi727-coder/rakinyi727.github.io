@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#170014">
+  <meta name="description" content="Rakinyi Beauty House — nail services, beauty, nails, hair and glamour. Book your appointment today.">
+  <title>Rakinyi Beauty House | Beauty, Nails, Hair & Glamour</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <style>
+    :root { --pink:#ff39b7; --hot:#ed159e; --rose:#ff9bdc; --ink:#160012; --panel:#26051f; --white:#fff7fd; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--white); background:radial-gradient(ellipse at 80% 0%,#4b0a3b 0,transparent 38%),var(--ink); font-family:"DM Sans",sans-serif; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1120px,92%); margin:auto; }
+    header { position:sticky; top:0; z-index:10; background:rgba(22,0,18,.9); backdrop-filter:blur(14px); border-bottom:1px solid #ffffff1a; }
+    nav { min-height:72px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-family:"Playfair Display",serif; font-size:1.35rem; font-style:italic; color:var(--pink); font-weight:700; }
+    .navlinks { display:flex; gap:24px; align-items:center; font-size:.9rem; color:#f5d8ec; }
+    .navlinks a:hover { color:var(--pink); }
+    .btn { display:inline-flex; align-items:center; justify-content:center; padding:13px 21px; border-radius:999px; background:linear-gradient(110deg,#ff39b7,#b90080); color:white; font-weight:700; box-shadow:0 8px 28px #ed159e40; transition:.2s; }
+    .btn:hover { transform:translateY(-2px); filter:brightness(1.1); }
+    .hero { padding:58px 0 70px; display:grid; grid-template-columns:1.02fr .98fr; align-items:center; gap:48px; }
+    .eyebrow { color:var(--rose); letter-spacing:.2em; text-transform:uppercase; font-size:.75rem; font-weight:700; }
+    h1 { font:700 clamp(2.8rem,6vw,5.4rem)/1.02 "Playfair Display",serif; margin:16px 0; }
+    h1 em { color:var(--pink); }
+    .lead { color:#e8c9df; font-size:1.08rem; line-height:1.8; max-width:520px; }
+    .actions { display:flex; flex-wrap:wrap; gap:13px; margin-top:27px; }
+    .btn.outline { background:transparent; border:1px solid #ff75ce88; box-shadow:none; }
+    .hero-card { position:relative; }
+    .hero-card:before { content:""; position:absolute; inset:-12px; border:1px solid #ff39b766; border-radius:28px; transform:rotate(2deg); }
+    .hero-card img { position:relative; display:block; width:100%; border-radius:22px; border:2px solid #ff8bd7; box-shadow:0 20px 70px #0009; }
+    section { padding:70px 0; }
+    .section-head { text-align:center; max-width:650px; margin:0 auto 38px; }
+    h2 { font:700 clamp(2rem,4vw,3rem)/1.15 "Playfair Display",serif; margin:10px 0; }
+    .section-head p { color:#d9b8d0; line-height:1.7; }
+    .services { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+    .service { background:linear-gradient(145deg,#35082b,#21031b); border:1px solid #ff39b733; border-radius:18px; padding:24px 20px; min-height:150px; }
+    .service .heart { color:var(--pink); font-size:1.35rem; }
+    .service h3 { margin:12px 0 7px; font-size:1.05rem; }
+    .service p { color:#d9b8d0; font-size:.88rem; line-height:1.6; margin:0; }
+    .promise { background:linear-gradient(110deg,#4b0a3b,#23021c); border-block:1px solid #ff39b733; }
+    .promise-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:25px; text-align:center; }
+    .promise strong { display:block; margin:10px 0 6px; }
+    .promise p { color:#d9b8d0; line-height:1.6; margin:0; font-size:.92rem; }
+    .contact-box { text-align:center; border:1px solid #ff39b766; border-radius:26px; padding:45px 22px; background:radial-gradient(ellipse at top,#5a0c47,#26051f 70%); }
+    .contact-box p { color:#e8c9df; line-height:1.7; }
+    .contact-links { display:flex; justify-content:center; flex-wrap:wrap; gap:12px; margin-top:24px; }
+    footer { padding:26px 0; border-top:1px solid #ffffff1a; color:#cdaec4; font-size:.85rem; }
+    .foot { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+    @media(max-width:800px) { .hero { grid-template-columns:1fr; padding-top:42px; gap:34px; } .hero-card { max-width:620px; margin:auto; } .services { grid-template-columns:repeat(2,1fr); } .navlinks { gap:12px; } .navlinks .hide-mobile { display:none; } }
+    @media(max-width:480px) { .services { grid-template-columns:1fr 1fr; gap:10px; } .service { padding:18px 14px; } nav { min-height:64px; } .navlinks { font-size:.82rem; } .brand { font-size:1.1rem; } section { padding:54px 0; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main navigation">
+      <a class="brand" href="#home">Rakinyi Beauty House</a>
+      <div class="navlinks">
+        <a class="hide-mobile" href="#services">Services</a>
+        <a class="hide-mobile" href="#about">Why us</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="https://wa.me/254796472993?text=Hello%20Rakinyi%20Beauty%20House%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Book Now</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Beauty • Nails • Hair • Glamour</div>
+      <h1>Where Beauty<br><em>Meets Elegance.</em></h1>
+      <p class="lead">Look good. Feel beautiful. Stay confident. Enjoy professional beauty services in a clean, relaxing space, with care and attention to detail.</p>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/254796472993?text=Hello%20Rakinyi%20Beauty%20House%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">Book on WhatsApp</a>
+        <a class="btn outline" href="#services">Explore Services</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <img src="assets/rakinyi-business-card.webp" alt="Rakinyi Beauty House business card showing its nail services and contact details">
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Our beauty menu</div>
+        <h2>Nail Services</h2>
+        <p>Beautiful finishes, neat details and styles that help you express yourself.</p>
+      </div>
+      <div class="services">
+        <article class="service"><div class="heart">♥</div><h3>Acrylic Nails</h3><p>Elegant, durable nail enhancements.</p></article>
+        <article class="service"><div class="heart">♥</div><h3>Builder Gel</h3><p>Beautiful structure and a polished finish.</p></article>
+        <article class="service"><div class="heart">♥</div><h3>Polygel</h3><p>Light-feeling enhancements with style.</p></article>
+        <article class="service"><div class="heart">♥</div><h3>Gel Nails</h3><p>Glossy colour for a lovely look.</p></article>
+        <article class="service"><div class="heart">♥</div><h3>Nail Tips</h3><p>Added length for your preferred style.</p></article>
+        <article class="service"><div class="heart">♥</div><h3>Nail Art</h3><p>Creative details to make your nails stand out.</p></article>
+        <article class="service"><div class="heart">♥</div><h3>Nail Repairs</h3><p>Careful fixes to refresh your manicure.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="promise" id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">The Rakinyi experience</div>
+        <h2>Beauty with care</h2>
+      </div>
+      <div class="promise-grid">
+        <div><div class="heart">♥</div><strong>Professional Services</strong><p>Thoughtful service and attention to detail.</p></div>
+        <div><div class="heart">♥</div><strong>Clean & Relaxing Space</strong><p>A welcoming atmosphere for your beauty time.</p></div>
+        <div><div class="heart">♥</div><strong>Affordable Prices</strong><p>Beautiful results with customer satisfaction in mind.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-box">
+        <div class="eyebrow">Your beauty appointment starts here</div>
+        <h2>Ready to feel beautiful?</h2>
+        <p>Contact Rakinyi Beauty House to enquire or book your appointment.</p>
+        <div class="contact-links">
+          <a class="btn" href="https://wa.me/254796472993?text=Hello%20Rakinyi%20Beauty%20House%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">WhatsApp: 0796 472 993</a>
+          <a class="btn outline" href="tel:+254796472993">Call Now</a>
+          <a class="btn outline" href="https://www.instagram.com/rakinyi_beauty_house/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+        <p style="margin-top:24px"><strong>Instagram:</strong> @rakinyi_beauty_house</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© <span id="year"></span> Rakinyi Beauty House. All rights reserved.</span>
+    <span>Where Beauty Meets Elegance.</span>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
